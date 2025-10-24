@@ -1,0 +1,15 @@
+{
+  "name": "@kailashsinh/registry",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo developer-kailashsinh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "gulp": "^5.0.1"
+  }
+}
